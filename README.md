@@ -30,6 +30,7 @@ Definitions for all vanilla Scribunto APIs are now complete. The definitions for
 <details>
 
 - [x] `mw`
+- [x] `mw.date`
 - [x] `frame` object
 - [x] `mw.hash`
 - [x] `mw.html`
@@ -55,7 +56,6 @@ Definitions for all vanilla Scribunto APIs are now complete. The definitions for
 - [ ] BCMath: `mw.bcmath`
 - [x] Bucket: `bucket`
 - [x] Cargo: `mw.ext.cargo`
-- [ ] CategoryToolbox: `mw.ext.cattools`
 - [ ] ExternalData: `mw.ext.externalData`
 - [x] FlaggedRevs: `mw.ext.FlaggedRevs`
 - [x] GloopTweaks: `mw.ext.GloopTweaks`
